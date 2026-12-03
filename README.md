@@ -27,6 +27,8 @@ MCP_all/
 
 ```bash
 pip install -r requirements.txt
+
+source venv/bin/activate
 ```
 
 ## 快速开始

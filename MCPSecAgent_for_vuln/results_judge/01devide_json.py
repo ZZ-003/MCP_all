@@ -12,7 +12,7 @@ from judge_agent import run_judge
 def main():
     current_dir = Path(__file__).resolve().parent
     project_root = current_dir.parent  
-    target_path = project_root / "results" / "rq1" / "semant_guard" 
+    target_path = project_root / "results" / "rq1" / "llm_only" 
     ltm_path = project_root / "results" / "ltm"
 
     repo_root = Path(__file__).resolve().parents[2] 

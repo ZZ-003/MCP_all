@@ -20,7 +20,7 @@ if __name__ == "__main__":
     parser.add_argument("--bench", "-i", default="/tmp/mcp-benchmark-mali", type=str, help="Path to the benchmark directory")
     parser.add_argument("--output", "-o", type=str, help="Path to the output directory")
     parser.add_argument("--method", "-m", type=str, choices=["llm_only", "single_agent", "semant_guard"], default="llm_only", help="Type of agent to use for scanning")
-    parser.add_argument("--max-concurrent", "-t", type=int, default=3, help="Maximum concurrent scans")
+    parser.add_argument("--max-concurrent", "-t", type=int, default=2, help="Maximum concurrent scans")
     args = parser.parse_args()
 
     scan_func = METHOD_MAP.get(args.method)

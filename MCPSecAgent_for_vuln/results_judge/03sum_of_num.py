@@ -53,6 +53,8 @@ def calculate_statistics_for_dir(results_dir: Path) -> Dict:
             if IN > 0:
                 stats["in_files"].append((file_path.parent.name, IN))
             
+            # TN 指标由：安全工具的数量 - FP 得到
+            # 安全工具数量的统计：https://my.feishu.cn/wiki/U74swBLzgiTEe4k2sCycHwBUnth?from=from_copylink
          
             stats["True_Positive"] += TP
             stats["False_Positive"] += FP

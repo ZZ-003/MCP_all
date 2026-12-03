@@ -11,7 +11,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Batch scan code repositories with different agents")
     parser.add_argument("--bench", "-i", default="/tmp/mcp-benchmark-mali", type=str, help="Path to the benchmark directory")
     parser.add_argument("--output", "-o", type=str, help="Path to the output directory")
-    parser.add_argument("--max-concurrent", "-t", type=int, default=1, help="Maximum concurrent scans")
+    parser.add_argument("--max-concurrent", "-t", type=int, default=2, help="Maximum concurrent scans")
     args = parser.parse_args()
 
     output_dir = args.output
